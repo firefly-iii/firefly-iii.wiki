@@ -7,4 +7,4 @@ This import routine can take either an hour, or about ten minutes. This depends 
 
 Whatever you decide to do, it should all work fine as long as you don't interrupt the thing.
 
-An import from Firefly III containing about a year and a half worth of entries may take up to two hours to import. This is mainly because beanstalkd (the only one I tried) fires a job every second; the import routine creates _a lot_ of jobs.
+An import from Firefly II containing about a year and a half worth of entries may take up to two hours to import. This is mainly because beanstalkd (the only one I tried) fires a job every second; the import routine creates _a lot_ of jobs.
