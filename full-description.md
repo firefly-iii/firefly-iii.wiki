@@ -61,9 +61,23 @@ Once you start creating transactions you start to realise that in a month, the s
 
 These are budgets. Budgets are a kind of "category" that come back every single month. Bills are returning (rent, water, electricity). You buy groceries every day. You need to pay rent every month. 
 
-In what is called an "envelope-system" you stuff money in envelopes and spend your money from those envelopes. Firefly III uses this method, which means you can create "envelopes" for any period.
+In what is called an "envelope-system" you stuff money in envelopes and spend your money from those envelopes. Firefly III uses this method, which means you can create "envelopes" for any period. Example: € 200,- for "groceries" or € 500,- for "bills"
 
 ## Categories
+
+Categories are slightly different. You might start to notice how some things don't need a budget, but do need some kind of meta-thing. A category might work. "Furniture", "interest", "shoes" and "lunch" are perfect categories. If you create those in combination with budgets you can see exactly where your money is going. Other examples:
+
+* Daily groceries
+* Money management
+* Lunch
+* Car
+* Public traffic
+
+### The difference between categories and budgets
+
+If you spend a certain amount on the same type of things _every month_, it's a budget. Bills are a budget. Groceries are a budget. "Going out" is a budget.
+
+First and foremost: a category is incidental. 
 
 ## Tags
 
