@@ -4,6 +4,8 @@ Firefly III is built on the following principles, and it has the following featu
 
 Since Firefly III has been built on how _I_ manage my finances, please read this carefully so we match on how to do things.
 
+## The general idea
+
 ## Accounts
 
 There are three kinds of accounts:
