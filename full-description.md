@@ -37,6 +37,16 @@ This split is there because my Googling into accounting has learned me that you 
 
 A transaction is a very simple thing. Money moves from A to B. It doesn't matter if this is an expense, your salary or you moving money around: money moves from A to B.
 
+``Savings account -> € 200 -> Checking account``
+
+This is fine wen you transfer money from one account to another. But when you spend or earn money, where does it go? Where does it come from?
+
+``Checking account -> € 15 -> Walmart (?)``
+
+``Your boss? -> € 1000 -> You``
+
+In accounting this is a problem. Money doesn't fall from the skies. It has to come from somewhere.
+
 ## Budgets
 
 ## Categories
