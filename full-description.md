@@ -89,6 +89,12 @@ Tags are an extension of categories and meant to expand on the meta-data include
 
 ## Piggy banks
 
+If you want to buy something expensive, you might need to save for it. Use piggy banks to save money. You can create piggy banks, set a target amount and start putting money in them. 
+
 ## Recurring transactions
 
+Rent, bills and insurance come back every month. By creating "recurring transactions" Firefly III will try to tell you what to expect, and when.
+
 ## Reports 
+
+Speaks for itself. Not very extended yet.
