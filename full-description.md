@@ -14,8 +14,9 @@ After being a grownup for a while I noticed I was living from paycheck to payche
 4. Then, I lived through the month. Up until the 23rd everything was going fine. I kept track of _all_ my expenses.
 5. On the 23rd (the second time) I got paid again. Yay! Quickly move to step 1 and put all of that money on my savings account.
 6. Finish the month. Preferably not in the red.
-7. Move the money to my checking account.
-8. Back to step one.
+7. It was the first of the month again. Move the money to my checking account, and back to step one.
+
+This procedure allowed me to program a very simple tool (the original Firefly) which held very simple things: transactions. Oh and some accounts to keep track of the money. But that was basically it. It showed me where my money went.
 
 (here be more text)
 
