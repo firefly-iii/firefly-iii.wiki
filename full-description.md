@@ -18,7 +18,7 @@ After being a grownup for a while I noticed I was living from paycheck to payche
 
 This procedure allowed me to program a very simple tool (the original Firefly) which held very simple things: transactions. Oh and some accounts to keep track of the money. But that was basically it. It showed me where my money went.
 
-(here be more text)
+In those early, exciting days, all I did was live from the 1st to the 31st of the month. The rest followed. Read below!
 
 ## Accounts
 
