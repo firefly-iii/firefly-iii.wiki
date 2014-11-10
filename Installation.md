@@ -2,7 +2,8 @@
 
 You will need:
 
-* A MySQL server.
+* A Linux server.
+* Apache or something similar.
 * Terminal access to a machine
 * PHP 5.5+
 * MySQL database ready
