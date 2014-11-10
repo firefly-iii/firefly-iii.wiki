@@ -19,7 +19,7 @@ Then, go to your machine, go to its webroot, and do this:
 * ``mkdir production``
 * ``cp database.php app.php mail.php production/``
 
-Edit the files in ``app/config/production`` to suite your needs. Make sure the database entries in ``database.php`` are working.
+Edit the files in ``app/config/production`` to suite your needs. Make sure the database entries in ``database.php`` are working. You will _need_ a working email address and fill in ``mail.php`` or you won't be able to create your own account.
 
 * Go back to the root of your application (``cd ../..``)
 * Enter ``php artisan migrate --seed --env=production``
