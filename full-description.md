@@ -45,7 +45,13 @@ This is fine wen you transfer money from one account to another. But when you sp
 
 ``Your boss? -> € 1000 -> You``
 
-In accounting this is a problem. Money doesn't fall from the skies. It has to come from somewhere.
+In accounting this is a problem. Money doesn't fall from the skies. It has to come from somewhere. It has to go somewhere. Money spent at Albert Heijn isn't lost. The Albert Heijn has it! Salary drawn from your boss doesn't appear out of thin air.. your boss lost that money (to you).
+
+So in Firefly and most other systems this is called a "double-entry bookkeeping system". You get money and your boss loses it. You spend money and the Walmart earns it:
+
+`` Your boss (-€1000) -> You (+€1000)``
+
+``You (-€15) -> ``
 
 ## Budgets
 
