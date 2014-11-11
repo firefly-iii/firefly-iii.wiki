@@ -1,8 +1,8 @@
-## Installation instructions:
+## Normal installation
 
 You will need:
 
-* A Linux server.
+* A Linux server. See below for Vagrant.
 * Apache or something similar.
 * Terminal access to a machine
 * PHP 5.5+
@@ -26,6 +26,29 @@ Edit the files in ``app/config/production`` to suite your needs. Make sure the d
 
 Done! Surf to your web server, the ``public/`` directory is your root.
 
-## No input file specified.
+### No input file specified.
 
 This happens when the .htaccess is botched or can't be read. Used the alternative that is mentioned on [Laravel's installation page](http://laravel.com/docs/4.2/installation)
+
+## Vagrant
+
+You will need:
+
+* [Vagrant](https://www.vagrantup.com/)
+* [VirtualBox](https://www.virtualbox.org/)
+* Time
+
+To get Firefly III running on Vagrant, first you need to check it out somewhere. For example, in ``~/Code/firefly-iii``:
+
+* ``cd ~``
+* ``mkdir Code``
+* ``cd Code``
+* ``git clone https://github.com/JC5/firefly-iii.git``
+
+Get a terminal window, and follow the instructions [on this page](http://laravel.com/docs/4.2/homestead) to get the "Homestead" VM running. Once you have that one running, do the following:
+
+* ``vagrant ssh`` to enter the VM
+* ``cd /home/vagrant/Code/firefly-iii``
+* ``composer update``
+
+While composer is running, go to the ``firefly-iii/app/config/homestead`` folder, either on your own computer or from within Vagrant. Open ``mail.php`` and fill in the authentication details for an email address. GMail has been prefilled.
