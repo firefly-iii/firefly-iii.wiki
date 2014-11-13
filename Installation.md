@@ -36,6 +36,7 @@ You will need:
 
 * [Vagrant](https://www.vagrantup.com/)
 * [VirtualBox](https://www.virtualbox.org/)
+* Git (or [Sourcetree](http://www.sourcetreeapp.com/))
 * Time
 
 To get Firefly III running on Vagrant, first you need to check it out somewhere. For example, in ``~/Code/firefly-iii``:
@@ -44,6 +45,8 @@ To get Firefly III running on Vagrant, first you need to check it out somewhere.
 * ``mkdir Code``
 * ``cd Code``
 * ``git clone https://github.com/JC5/firefly-iii.git``
+
+Or use Sourcetree to put it somewhere.
 
 Get a terminal window, and follow the instructions [on this page](http://laravel.com/docs/4.2/homestead) to get the "Homestead" VM running. Once you have that one running, do the following:
 
