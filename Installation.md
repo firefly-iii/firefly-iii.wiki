@@ -2,56 +2,64 @@
 
 You will need:
 
-* A Linux server. See below for Vagrant.
-* Apache or something similar.
-* Terminal access to a machine
-* PHP 5.5+
-* MySQL database ready
-* [Composer](https://getcomposer.org/)
+* Access to the terminal of a Linux server with the following software:
+  * Apache or nginx
+  * PHP 5.5+
+  * MySQL database ready
+  * [Composer](https://getcomposer.org/)
+  * git
 
-Then, go to your machine, go to its webroot, and do this:
+Login, find the root of the web server and run the following commands:
 
-* ``composer create-project grumpydictator/firefly-iii .``
-* ``cd app``
-* ``chmod -R g+w storage``
-  * _If this doesn't work, just make sure that the_ ``app/storage`` _directory is writeable._
-* ``cd config`` assuming you're still in ``app/``
-* ``mkdir production``
-* ``cp database.php app.php mail.php production/``
+``git clone https://github.com/JC5/firefly-iii.git .``
 
-Edit the files in ``app/config/production`` to suite your needs. Make sure the database entries in ``database.php`` are working. You will _need_ a working email address and fill in ``mail.php`` or you won't be able to create your own account.
+This should checkout the entirety of Firefly III into the current directory.
 
-* Go back to the root of your application (``cd ../..``)
-* Enter ``php artisan migrate --seed --env=production``
+Then, run the following command:
 
-Done! Surf to your web server, the ``public/`` directory is your root.
+``composer update --prefer-dist --no-dev``
 
-### No input file specified.
+This should install all external dependencies. To continue, we need to know your current **environment** which is probably "production":
 
-This happens when the .htaccess is botched or can't be read. Used the alternative that is mentioned on [Laravel's installation page](http://laravel.com/docs/4.2/installation)
+``php artisan env``
 
-## Vagrant
+The result is something you must remember. In the following examples, it's **production**.
 
-You will need:
+* ``mkdir app/config/production``
+* ``cp app/config/database.php app/config/production``
+* ``cp app/config/mail.php app/config/production``
+* ``cp app/config/app.php app/config/production``
 
-* [Vagrant](https://www.vagrantup.com/)
-* [VirtualBox](https://www.virtualbox.org/)
-* Git (or [Sourcetree](http://www.sourcetreeapp.com/))
-* Time
+Edit the files to contain the following:
 
-To get Firefly III running on Vagrant, first you need to check it out somewhere. For example, in ``~/Code/firefly-iii``:
+#### app.php
+```
+<?php
 
-* ``cd ~``
-* ``mkdir Code``
-* ``cd Code``
-* ``git clone https://github.com/JC5/firefly-iii.git``
+return [
+    'timezone'        => 'UTC',
+    'key'             => md5('REPLACE ME'),
+];
+```
 
-Or use Sourcetree to put it somewhere.
+#### database.php
 
-Get a terminal window, and follow the instructions [on this page](http://laravel.com/docs/4.2/homestead) to get the "Homestead" VM running. Once you have that one running, do the following:
+_Leave the file as is, just replace the proper values for your database._
 
-* ``vagrant ssh`` to enter the VM
-* ``cd /home/vagrant/Code/firefly-iii``
-* ``composer update``
+#### mail.php
 
-While composer is running, go to the ``firefly-iii/app/config/homestead`` folder, either on your own computer or from within Vagrant. Open ``mail.php`` and fill in the authentication details for an email address. GMail has been prefilled.
+_Leave the file as is, but replace the values for your email address. If you need one, create a GMail address._
+
+Once you've set this up, run the following command:
+
+``php artisan migrate --seed --env=XXXXXX``
+
+Be sure to replace XXXXXX with your environment.
+
+Finally, make sure that the storage directories are writeable, _for example_ by using this command:
+
+``chmod -R g+w storage``
+
+### Done! 
+
+Surf to your web server, the ``public/`` directory is your root. You may want to change your web server's configuration.
