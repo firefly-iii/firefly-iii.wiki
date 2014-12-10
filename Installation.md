@@ -58,7 +58,7 @@ Be sure to replace XXXXXX with your environment.
 
 Finally, make sure that the storage directories are writeable, _for example_ by using this command:
 
-``chmod -R g+w storage``
+``chmod -R g+w app/storage``
 
 ### Done! 
 
