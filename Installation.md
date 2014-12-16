@@ -5,11 +5,13 @@ You will need:
 * Access to the terminal of a Linux server with the following software:
   * Apache or nginx
   * PHP 5.5+
-  * MySQL database ready
+  * MySQL
   * [Composer](https://getcomposer.org/)
   * git
 
-Login, find the root of the web server and run the following commands:
+Make sure you have a MySQL database ready, together with the username and password for that database.
+
+Then login, find the root of the web server and run the following commands:
 
 ``git clone https://github.com/JC5/firefly-iii.git .``
 
@@ -48,7 +50,7 @@ _Leave the file as is, just replace the proper values for your database._
 
 #### mail.php
 
-_Leave the file as is, but replace the values for your email address. If you need one, create a GMail address._
+_Leave the file as is, but replace the values for your email address. If you need one, [create a GMail address here](https://accounts.google.com/SignUp)._ Firefly III uses this account to send out occasional emails.
 
 Once you've set this up, run the following command:
 
@@ -58,8 +60,29 @@ Be sure to replace XXXXXX with your environment.
 
 Finally, make sure that the storage directories are writeable, _for example_ by using this command:
 
-``chmod -R g+w app/storage``
+* ``chmod -R g+w app/storage``
+* ``chmod -R 777 app/storage``
 
-### Done! 
+### Registering
 
-Surf to your web server, the ``public/`` directory is your root. You may want to change your web server's configuration.
+Surf to your web server, the ``public/`` directory is your root. You may want to change your web server's configuration so you can surf to / and get Firefly.
+
+You will see a Sign In screen. Use the Register pages to create a new account.
+
+## Upgrading
+
+An upgrade of Firefly III should be easy. First, go to the root of your application. This is not the ``public/`` directory, but rather the directory below it.
+
+Run the following command to retreive the latest files from Github:
+
+``git pull``
+
+Run this command to find out what your _environment_ is. It's usually "production" but results may vary:
+
+``php artisan env``
+
+Then, run the following command to upgrade the database:
+
+``php artisan migrate --env=XXXXXXX``
+
+Make sure that you replace XXXX with your current environment. 
