@@ -21,7 +21,15 @@ Then, run the following command:
 
 ``composer update --prefer-dist --no-dev``
 
-This should install all external dependencies. To continue, we need to know your current **environment** which is probably "production":
+This should install all external dependencies.
+
+You might see this error:
+
+``Class Codeception\c3\Installer is not autoloadable, can not call post-update-cmd script``
+
+This is just **fine**.
+
+To continue, we need to know your current **environment** which is probably "production":
 
 ``php artisan env``
 
