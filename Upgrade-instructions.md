@@ -1,4 +1,4 @@
-## Upgrade from < 3.3 tot 3.3 and higher.
+## Upgrade from < 3.3 to 3.3 and higher.
 
 1. Run ``git pull`` on the root of your Firefly III directory.
 2. Run ``composer update``.
