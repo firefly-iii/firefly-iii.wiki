@@ -4,9 +4,11 @@
 2. Run ``composer update``.
 3. Run ``php artisan env`` and remember your environment.
 4. Run ``php artisan migrate --env=xxxx`` where xxxx is your environment.
-5. 
+5. copy ``.env.example`` to ``.env`` and fill in the details you had in ``app/config/(environment)/*.php``.
 
+This should successfully upgrade your Firefly III installation from < 3.3 to 3.3. Since this is a framework upgrade this can be pretty intensive. The database remains the same though, so it should be relatively easy.
 
+## Upgrade under 3.3
 
 Upgrading Firefly consists of the following:
 
