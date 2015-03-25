@@ -8,3 +8,6 @@ Enter an email address and set a password. Firefly will subsequently log you in.
 Once you have a new account, you'll need at least _one_ [asset account](Asset-accounts) to continue.
 
 Create a new asset account by clicking "Start from scratch". _Only_ fill in the "Name". Press "Store new asset account".
+
+The list you see contains one account, the one you just made. Continue by creating your other asset accounts, if this applies to you.
+
