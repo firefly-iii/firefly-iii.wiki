@@ -9,7 +9,7 @@ Once you have a new account, you'll need at least _one_ [asset account](Asset-ac
 
 Create a new asset account by clicking "Start from scratch". _Only_ fill in the "Name". Leave the other values alone for now. Press "Store new asset account".
 
-The list you see contains one account, the one you just made. Continue by creating your other asset accounts, if this applies to you.
+The list you see contains one account, the one you just made. Continue by creating your other asset accounts, if this applies to you. Most people also have a savings account. To create it, select ``Actions`` (on the right in the bar that says ``Asset accounts`` and click ``New asset account``.
 
 # Create a new budget
 Create a budget called "Bills". This will contain transactions that are, well, bills. Click ``Budgets``, then ``Create new budget``. Fill in "Bills" and press ``Store new budget``.
@@ -18,9 +18,9 @@ Create a budget called "Bills". This will contain transactions that are, well, b
 Create a new withdrawal to see if everything works. Go to ``Create new``, and click ``Withdrawal``. Fill in the fields as follows:
 
 - Description: My first expense!
-- Asset account: select either one.
+- Asset account: _Select one of your accounts_
 - Expense account: Type "Wallmart".
-- Amount: enter any amount.
+- Amount: _enter any amount._
 - Date: date of today. Leave as is.
 - Budget: select "Bills".
 - Category: Enter "Test Category".
