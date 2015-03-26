@@ -33,12 +33,12 @@ Go to the homepage / index. On the right, the withdrawal should be listed. The b
 - **Budgets**, also when you select "Bills";
 - **Categories** when you select "Test Category";
 - **Expense accounts** (under **Accounts**) should have a negative balance for the account you used in the form.
-- **reports**, in both the yearly, monthly and budget reports;
+- **Reports**, in both the yearly, monthly and budget reports;
 
 You should be able to find the relevant entries and the same withdrawal over and over again. This should help you verify that the system works and the withdrawal is reflected in various forms and fields.
 
 # Continue into "the past"
-To work in "the past", pick a day (last week, last month). Remember the date you picked. Start creating all withdrawals, deposits and transfers that have occured up until today. You will end up with a full history of transactions for the past period. 
+To work in "the past", pick a day (last week, last month). Remember the date you picked. Start creating all withdrawals, deposits and transfers that have occured since that date, up until today. You will end up with a full history of transactions for the past period. 
 
 The balance(s) of your asset account(s) is probably wrong, because you started your new asset accounts at 0 instead of on a proper opening balance.
 
