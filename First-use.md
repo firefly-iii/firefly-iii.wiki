@@ -38,6 +38,8 @@ Go to the homepage / index. On the right, the withdrawal should be listed. The b
 You should be able to find the relevant entries and the same withdrawal over and over again. This should help you verify that the system works and the withdrawal is reflected in various forms and fields.
 
 # Continue into "the past"
+First, remove the tranaction you've made as a test. You can also delete the "Test Category"-category and the "Bills"-budget but that is up to you.
+
 To work in "the past", pick a day (last week, last month). Remember the date you picked. Start creating all withdrawals, deposits and transfers that have occured since that date, up until today. You will end up with a full history of transactions for the past period. 
 
 The balance(s) of your asset account(s) is probably wrong, because you started your new asset accounts at 0 instead of on a proper opening balance.
@@ -57,6 +59,7 @@ Another example: Your actual balance is 548,34. Firefly reports a balance of 891
 Edit the account using the pencil button. Take the date you've remember earlier and enter it in "opening balance date". Enter the result of the sum as the "opening balance". Firefly should now correctly reflect your account balance, and will continue to do so.
 
 ## Or continue into "the present"
+
 
 (TODO)
 
