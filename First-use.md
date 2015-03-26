@@ -28,14 +28,39 @@ Create a new withdrawal to see if everything works. Go to ``Create new``, and cl
 Press ``Store new withdrawal``.
 
 # Validate
+Go to the homepage / index. On the right, the withdrawal should be listed. The balance of the account should have dropped. The following pages should reflect your new withdrawal:
 
-Go to the homepage / index. On the right, the withdrawal should be listed. The balance of the account should have dropped. Under budgets, categories and accounts > expense accounts you should be able to find the relevant entries and the same withdrawal over and over again.
+- **Budgets**, also when you select "Bills";
+- **Categories** when you select "Test Category";
+- **Expense accounts** (under **Accounts**) should have a negative balance for the account you used in the form.
+- **reports**, in both the yearly, monthly and budget reports;
 
-# Reports
-Reports should reflect this one withdrawal as well.
+You should be able to find the relevant entries and the same withdrawal over and over again. This should help you verify that the system works and the withdrawal is reflected in various forms and fields.
 
-# Continue!
+# Continue into "the past"
+To work in "the past", pick a day (last week, last month). Remember the date you picked. Start creating all withdrawals, deposits and transfers that have occured up until today. You will end up with a full history of transactions for the past period. 
 
-Create withdrawals, deposits and transfers at will.
+The balance(s) of your asset account(s) is probably wrong, because you started your new asset accounts at 0 instead of on a proper opening balance.
+
+Go to **Accounts** > **Asset accounts** and read the balance for each account. For each account, apply the following sum:
+
+> ActualBalance - FireflyBalance = **CorrectedBalance**
+
+Example: Your actual balance is 375,20. Firefly reports a balance of 230,10:
+
+> 375,20 - 230,10 = **145,10**
+
+Another example: Your actual balance is 548,34. Firefly reports a balance of 891,50.
+
+> 548,34 - 891,50 = **-343,16**
+
+Edit the account using the pencil button. Take the date you've remember earlier and enter it in "opening balance date". Enter the result of the sum as the "opening balance". Firefly should now correctly reflect your account balance, and will continue to do so.
+
+## Or continue into "the present"
+
+(TODO)
+
+# Next steps..
+
 
 Then, continue with budgeting (TODO), saving money (TODO), big expenses (TODO), or accounts (TODO)
