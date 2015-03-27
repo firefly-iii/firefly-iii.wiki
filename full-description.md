@@ -1,5 +1,3 @@
-# Full description
-
 This is the full description of how Firefly III works. A note: since Firefly III has been built on how _I_ manage my finances, please read this carefully so we match on how to do things.
 
 ## The general idea
