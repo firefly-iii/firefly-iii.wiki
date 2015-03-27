@@ -1,5 +1,5 @@
 # First launch
-When you launch Firefly, you'll be asked to register yourself.
+When you launch Firefly, you'll be asked to login. Since you have no account, please register yourself.
 
 # Registering
 Enter an email address and set a password. Firefly will subsequently log you in. You should get an email as well, confirming your registration.
