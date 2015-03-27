@@ -60,8 +60,9 @@ Edit the account using the pencil button. Take the date you've remember earlier 
 
 ## Or continue into "the present"
 
+First, delete the test withdrawal, if you did not already do so. Then, edit your asset accounts to reflect your most recent balance.
 
-(TODO)
+Remember the most recent transaction your bank statements show you. When you receive new statements (on paper) or when new ones appear on your bank's website, simply enter them. Firefly will reflect your balance accurately.
 
 # Next steps..
 
