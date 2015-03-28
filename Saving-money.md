@@ -39,4 +39,4 @@ As you can see, I can already buy the camera but the rest will have to wait. I'v
 
 When you create transfers to or from your savings account you can select a piggy bank in the "Create new transfer" screen. This will automatically add or remove money from your piggy banks, whichever is applicable.
 
-Then, continue with [budgeting](https://github.com/JC5/firefly-iii/wiki/Budgeting), big expenses (TODO), or accounts (TODO)
+Then, continue with [budgeting](https://github.com/JC5/firefly-iii/wiki/Budgeting), [big expenses](https://github.com/JC5/firefly-iii/wiki/Big-expenses) (TODO), or accounts (TODO)
