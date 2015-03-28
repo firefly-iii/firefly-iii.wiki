@@ -12,12 +12,12 @@ Let's say I have a savings account with 800 euro's in it:
 
 I want to save up for new stuff. A new couch, a new TV, a new bike and a new camera, all of which are quite expensive. Just like a lot of people have a piggy bank, Firefly features digital piggy banks that can be used to save money. Go to ``Money management``, and click ``Piggy banks``
 
-The view you'll get is boring because it's empty, but that will change. Click any of the two ``Create new piggy bank``
+The view you'll get is boring because it's empty, but that will change. Click any of the two ``Create new piggy bank``-buttons.
 
 # Piggy banks
 First up is the new couch. The name of your new piggy bank should be "couch". It's going to cost € 600,- so we might as well fill that in under "Target amount". And since we're saving on our savings account, be sure to select that account under "Save on account". We don't have an absolute target date for the new couch, we just want it in the near future. Forget about the target date and the reminders for now. They are easy to understand without me explaining it.
 
-Press ``Store new piggy bank``
+Press ``Store new piggy bank``.
 
 Then, create new piggy banks for other things you want. In my case, it's the TV, the bike and the camera. The result looks like this:
 
