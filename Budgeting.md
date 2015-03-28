@@ -36,6 +36,5 @@ When you spend money, and assign withdrawals to a budget, the bottom bar (which 
 
 Click the name of any budget to see details.
 
-# Continue
-
-Continue with [saving money](https://github.com/JC5/firefly-iii/wiki/Saving-money), [big expenses](https://github.com/JC5/firefly-iii/wiki/Big-expenses), or accounts (TODO)
+# Next steps..
+Continue with the pages in the sidebar.
