@@ -65,6 +65,4 @@ First, delete the test withdrawal, if you did not already do so. Then, edit your
 Remember the most recent transaction your bank statements show you. When you receive new statements (on paper) or when new ones appear on your bank's website, simply enter them. Firefly will reflect your balance accurately.
 
 # Next steps..
-
-
-Then, continue with [budgeting](https://github.com/JC5/firefly-iii/wiki/Budgeting), [saving money](https://github.com/JC5/firefly-iii/wiki/Saving-money), [big expenses](https://github.com/JC5/firefly-iii/wiki/Big-expenses), accounts (TODO), bills (TODO) or one of the other features (TODO).
+Continue with the pages in the sidebar.
