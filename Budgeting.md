@@ -35,3 +35,7 @@ If you set your budgets too high, the bar will also reflect this, as you can [se
 When you spend money, and assign withdrawals to a budget, the bottom bar (which is empty in my examples) will start to fill up. The budget itself will also show you the expenses. They will turn red when you overspend.
 
 Click the name of any budget to see details.
+
+# Continue
+
+Continue with saving money (TODO), big expenses (TODO), or accounts (TODO)
