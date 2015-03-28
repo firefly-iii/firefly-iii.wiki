@@ -38,3 +38,5 @@ Use the plus and minus button to add money to the piggy banks. You can only add 
 As you can see, I can already buy the camera but the rest will have to wait. I've left € 50,- undivided because I couldn't decide what to do with it.
 
 When you create transfers to or from your savings account you can select a piggy bank in the "Create new transfer" screen. This will automatically add or remove money from your piggy banks, whichever is applicable.
+
+Then, continue with [budgeting](https://github.com/JC5/firefly-iii/wiki/Budgeting), big expenses (TODO), or accounts (TODO)
