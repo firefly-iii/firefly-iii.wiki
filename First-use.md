@@ -12,35 +12,35 @@ Create a new asset account by clicking "Start from scratch". _Only_ fill in the 
 The list you see contains one account, the one you just made. Continue by creating your other asset accounts, if this applies to you. Most people also have a savings account. To create it, select ``Actions`` (on the right in the bar that says ``Asset accounts`` and click ``New asset account``.
 
 # Create a new budget
-Create a budget called "Bills". This will contain transactions that are, well, bills. Click ``Budgets``, then ``Create new budget``. Fill in "Bills" and press ``Store new budget``.
+Create a budget called "Groceries". This will contain transactions that are groceries, like food and household items. Click ``Budgets``, then ``Create new budget``. Fill in "Groceries" and press ``Store new budget``.
 
 # Creating withdrawals
 Create a new withdrawal to see if everything works. Go to ``Create new``, and click ``Withdrawal``. Fill in the fields as follows:
 
 - Description: My first expense!
 - Asset account: _Select one of your accounts_
-- Expense account: Type "Wallmart".
-- Amount: _enter any amount._
+- Expense account: Type the name of your nearest supermarket.
+- Amount: € ($) 19.50
 - Date: date of today. Leave as is.
-- Budget: select "Bills".
-- Category: Enter "Test Category".
+- Budget: select "Groceries".
+- Category: Enter "Daily groceries".
 
 Press ``Store new withdrawal``.
 
 # Validate
 Go to the homepage / index. On the right, the withdrawal should be listed. The balance of the account should have dropped. The following pages should reflect your new withdrawal:
 
-- **Budgets**, also when you select "Bills";
-- **Categories** when you select "Test Category";
+- **Budgets**, also when you select "Groceries";
+- **Categories** when you select "Daily groceries";
 - **Expense accounts** (under **Accounts**) should have a negative balance for the account you used in the form.
 - **Reports**, in both the yearly, monthly and budget reports;
 
 You should be able to find the relevant entries and the same withdrawal over and over again. This should help you verify that the system works and the withdrawal is reflected in various forms and fields.
 
 # Continue into "the past"
-First, remove the tranaction you've made as a test. You can also delete the "Test Category"-category and the "Bills"-budget but that is up to you.
+First, remove the transaction you've made as a test. You can also delete the "Daily groceries"-category and the "Groceries"-budget but that is up to you.
 
-To work in "the past", pick a day (last week, last month). Remember the date you picked. Start creating all withdrawals, deposits and transfers that have occured since that date, up until today. You will end up with a full history of transactions for the past period. 
+To work in "the past", pick a day (last week, last month). Remember the date you picked. Start creating all withdrawals, deposits and transfers that have occurred since that date, up until today. You will end up with a full history of transactions for the past period. 
 
 The balance(s) of your asset account(s) is probably wrong, because you started your new asset accounts at 0 instead of on a proper opening balance.
 
