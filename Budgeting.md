@@ -38,4 +38,4 @@ Click the name of any budget to see details.
 
 # Continue
 
-Continue with saving money (TODO), big expenses (TODO), or accounts (TODO)
+Continue with [saving money](https://github.com/JC5/firefly-iii/wiki/Saving-money), big expenses (TODO), or accounts (TODO)
