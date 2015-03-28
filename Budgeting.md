@@ -16,7 +16,7 @@ Go to Firefly, and click ``Budgets``. Using the button ``Create new budget``, cr
 
 # Update your monthly allowance
 
-As you can see in the screenshot, the amount of money available to me in March 2015 is € 1000,-. If you like, change this to reflect your financial situation.
+As you can see in the screenshot, the amount of money available to me in March 2015 is € 1000,-. If you like, change this to reflect your financial situation. Click on the amount to change it. You need to change this every month.
 
 # Set budgets
 
