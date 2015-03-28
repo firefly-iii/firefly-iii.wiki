@@ -67,4 +67,4 @@ Remember the most recent transaction your bank statements show you. When you rec
 # Next steps..
 
 
-Then, continue with [budgeting](https://github.com/JC5/firefly-iii/wiki/Budgeting), [saving money](https://github.com/JC5/firefly-iii/wiki/Saving-money) (TODO), big expenses (TODO), or accounts (TODO)
+Then, continue with [budgeting](https://github.com/JC5/firefly-iii/wiki/Budgeting), [saving money](https://github.com/JC5/firefly-iii/wiki/Saving-money), big expenses (TODO), or accounts (TODO)
