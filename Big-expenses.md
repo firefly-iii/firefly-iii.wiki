@@ -49,4 +49,5 @@ This should relate the two transactions:
 
 The end result is an expense which is covered, despite being outside of your usual budgets.
 
-Continue with [budgeting](https://github.com/JC5/firefly-iii/wiki/Budgeting), [saving money](https://github.com/JC5/firefly-iii/wiki/Saving-money), or accounts (TODO)
+# Next steps..
+Continue with the pages in the sidebar.
