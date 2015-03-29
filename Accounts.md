@@ -17,6 +17,5 @@ Likewise, if you deposit cash into an asset account, don't mention a revenue acc
 # Revenue accounts
 A revenue account belongs to anyone or any company that sends you money. These may be your employer, parents or friends. Possibly these are clients or the government.
 
-# Transaction "journals"
-
-There's a reason Firefly has split account types like this. It has to do with money management. You can read some more on the page called "full description". 
+### Transaction "journals"
+There's a reason Firefly has split account types like this. It has to do with money management. You can read some more on the page called "[full description](https://github.com/JC5/firefly-iii/wiki/full-description)". 
