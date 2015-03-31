@@ -27,6 +27,8 @@ You might see this error:
 
 ``Class Codeception\c3\Installer is not autoloadable, can not call post-update-cmd script``
 
+_THE INSTRUCTIONS BELOW ARE OUT OF DATE_
+
 This is just **fine**.
 
 To continue, we need to know your current **environment** which is probably "production":
