@@ -35,7 +35,7 @@ APP_ENV=production
 APP_DEBUG=false
 ```
 
-Make sure you generate a random key (max length: 32) for the ``APP_KEY`` field.
+Make sure you [generate a random key](https://identitysafe.norton.com/password-generator/) (max length: 32) for the ``APP_KEY`` field.
 
 ### Migration
 Once you've set this up, run the following command:
