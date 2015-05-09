@@ -8,13 +8,13 @@ Amounts are not encrypted. In the unlikely case of a database breach, entries ma
 
 Database backups are created regularly (off-site). If you use the demo site for more than a few hours, your data will end up in a (PGP encrypted) backup for up to 30 days.
 
+There are some disclaimers for this demo site.
+
+* Everything is offered as is. If your data is broken or gone, sorry.
+* Although the site and the web server itself are pretty secure, remember that I have access to your data.
+
 Still there are also advantages to the demo site:
 
 * Your password is hashed very securely.
 * It runs on a secure https connection.
 * It's also used by me so it's almost always up.
-
-Nevertheless, there are some disclaimers to this demo site.
-
-* Everything is offered as is. If your data is broken or gone, sorry.
-* Although the site and the web server itself are pretty secure, remember that I have access to your data.
