@@ -1,6 +1,6 @@
 If you want to use the [demo site](https://geld.nder.be/) either temporarily or permanently, please remember the following:
 
-First, although almost all entries are encrypted (in case of a database breach), I can read them if I want to. I have very little interest in your finances, but remember that Firefly III is not built to protect your information from the person running it. In theory, I can see everything.
+First, although almost all entries are encrypted (in case of a database breach), I can read them if I want to. I have very little interest in your finances, but remember that Firefly III is not built to protect your information from the person running it. After all, you're supposed to run _your own_ copy. Don't look at me when you use mine. In theory, I can see everything.
 
 If you install Firefly III on your own site, I cannot see anything of course.
 
@@ -12,4 +12,9 @@ Still there are also advantages to the demo site:
 
 * Your password is hashed very securely.
 * It runs on a secure https connection.
-* It's also used by me so it's always up.
+* It's also used by me so it's almost always up.
+
+Nevertheless, there are some disclaimers to this demo site.
+
+* Everything is offered as is. If your data is broken or gone, sorry.
+* Although the site and the web server itself are pretty secure, remember that I have access to your data.
