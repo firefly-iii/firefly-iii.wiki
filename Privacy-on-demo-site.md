@@ -18,3 +18,5 @@ Still there are also advantages to the demo site:
 * Your password is hashed very securely.
 * It runs on a secure https connection.
 * It's also used by me so it's almost always up.
+
+Oh and you're account will be automatically blocked after one week.
