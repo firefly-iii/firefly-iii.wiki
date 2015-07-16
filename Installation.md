@@ -18,7 +18,7 @@ Because Firefly III needs some special tools to install it, you must have access
 
 Login to your webserver and go to the directory where you want to install Firefly III. Please keep in mind that the web root of Firefly III is in the ``firefly-iii/public/`` directory, so you may need to update your web server configuration.
 
-``composer create-project grumpydictator/firefly-iii``
+``composer create-project grumpydictator/firefly-iii --no-dev``
 
 Everything will be installed in the ``firefly-iii/`` directory.
 
