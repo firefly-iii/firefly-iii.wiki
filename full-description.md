@@ -75,7 +75,7 @@ Categories are slightly different. You might start to notice how some things don
 * Money management
 * Lunch
 * Car
-* Public traffic
+* Public transport
 * House
 
 Firefly III allows you to dynamically create and manage categories. Fancy charts will show you how your money is divided over categories.
