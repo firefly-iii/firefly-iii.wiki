@@ -3,30 +3,29 @@
 To install Firefly III you'll need to have the following:
 
 * A web server (Apache, nginx);
-* A database server (MySQL, etc.);
 * A GMail address or other mailing facilities.
-
-Because Firefly III needs some special tools to install it, you must have access to the terminal on your web server. It's simply not enough to have web hosting where you may upload stuff. In theory however, it is possible to do all of this locally and then upload it to your web server.
-
-## Prerequisites
-
 * Access to [Composer](https://getcomposer.org/)
 * Make sure you have a MySQL database ready, together with the username and password for that database.
 * Firefly III has a lot of dependencies. It helps if you have a Github account.
+
+Because Firefly III needs some special tools to install it, you must have access to the terminal on your web server. It's simply not enough to have web hosting where you may upload stuff. In theory however, it is possible to do all of this locally and then upload it to your web server.
 
 ## Installation steps
 
 Login to your web server and go to the directory where you want to install Firefly III. Please keep in mind that the web root of Firefly III is in the ``firefly-iii/public/`` directory, so you may need to update your web server configuration.
 
-``composer create-project grumpydictator/firefly-iii --no-dev``
+Once you're there, run the following command:
 
-Everything will be installed in the ``firefly-iii/`` directory. If you don't want that, use this command:
+* ``git clone https://github.com/JC5/firefly-iii.git . --depth 1``
 
-``composer create-project grumpydictator/firefly-iii some-other-directory --no-dev``
+Or variants:
 
-You may also use a ``.`` as directory name.
+* ``git clone https://github.com/JC5/firefly-iii.git some-other-dir --depth 1``
+* ``git clone https://github.com/JC5/firefly-iii.git --depth 1`` (defaults to ``firefly-iii``)
 
 ***
+
+Then:
 
 Open ``firefly-iii/.env``.
 
@@ -39,6 +38,7 @@ Open ``firefly-iii/.env``.
 Once you've set this up, run the following commands:
 
 * ``cd firefly-iii`` (or how you've named your folder)
+* ``composer update``
 * ``php artisan migrate --seed --env=production``
 
 Finally, make sure that the storage directories are writeable, _for example_ by using this command:
