@@ -16,7 +16,8 @@ When you create a transaction with the following properties, it will match to th
 
 If you do this with a number of bills your installation of Firefly will show a chart similar to this one:
 
+![Example of bills](https://i.nder.be/hup3p3zh)
 
+Individual bills will end up looking like this picture:
 
-
-It works by matching the amount of your transactions and their description to possible key words. If they match, the transaction 
+![Example of bill](https://i.nder.be/hnc93dsc)
