@@ -55,3 +55,19 @@ Finally, make sure that the storage directories are writeable, _for example_ by 
 Surf to your web server, the ``public/`` directory is your root. You may want to change your web server's configuration so you can surf to ``/`` and get Firefly.
 
 You will see a Sign In screen. Use the Register pages to create a new account. After you've created a new account, you will get an introduction screen.
+
+## Installation errors
+
+Some common errors:
+
+### Return value
+
+`Fatal error: Can't use method return value in write context in /var/www/firefly-iii/bootstrap/cache/compiled.php on line 646`
+
+Solution: Use PHP 5.6 or higher, not 5.4
+
+### BCMath
+
+`PHP message: PHP Fatal error: Call to undefined function FireflyIII\Http\Controllers\bcscale() in /var/www/firefly-iii/app/Http/Controllers/HomeController.php on line 76`
+
+Solution: you haven't enabled or installed the BCMath module.
