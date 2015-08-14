@@ -8,5 +8,5 @@
   * [**Budgeting**](https://github.com/JC5/firefly-iii/wiki/Budgeting)
   * [**Big expenses**](https://github.com/JC5/firefly-iii/wiki/Big-expenses)
   * [**Accounts**](https://github.com/JC5/firefly-iii/wiki/Accounts)
-  * Bills
+  * [**Bills**](https://github.com/JC5/firefly-iii/wiki/Bills)
   * Other features
