@@ -3,6 +3,10 @@
 To install Firefly III you'll need to have the following:
 
 * A web server (Apache, nginx);
+* PHP 5.6+
+* [PHP BCMath Arbitrary Precision Mathematics](http://php.net/manual/en/book.bc.php), a PHP module.
+* [PHP Mcrypt](http://php.net/manual/en/book.mcrypt.php)
+* [PHP MBstring](http://php.net/manual/en/book.mbstring.php)
 * A GMail address or other mailing facilities.
 * Access to [Composer](https://getcomposer.org/)
 * Make sure you have a MySQL database ready, together with the username and password for that database.
