@@ -8,4 +8,6 @@ Consider these transactions on account "Main account":
 * **Account opening balance on 18 sep 2015 (112.00)**
 * Coffee on 121sep 2015 (5.00)
 
-If your installation of Firefly shows 0.00 as the opening balance (or simply an empty field) you will need a fix which I will write down at this spot very soon.
+If your installation of Firefly shows 0.00 as the opening balance (or simply an empty field) instead of 112.00 you will need a fix which I will write down at this spot very soon.
+
+If you have not used Firefly before version 3.5.1 this bug will not affect you.
