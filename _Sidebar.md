@@ -10,3 +10,5 @@
   * [**Accounts**](https://github.com/JC5/firefly-iii/wiki/Accounts)
   * [**Bills**](https://github.com/JC5/firefly-iii/wiki/Bills)
   * Other features
+* **More stuff**
+  * [**Known bugs**](https://github.com/JC5/firefly-iii/wiki/Known-bugs)
