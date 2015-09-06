@@ -4,7 +4,7 @@ These are some notes for myself to handle tag rules and tag modes:
 #### Nothing
 
 * Normal tag, tag mode _"nothing"_
-  * Accepts any transaction.
+  * Accepts any transaction. 
 
 
 #### Balancing act
