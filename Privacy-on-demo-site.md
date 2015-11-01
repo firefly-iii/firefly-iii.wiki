@@ -19,4 +19,4 @@ Still there are also advantages to the demo site:
 * It runs on a secure https connection.
 * It's also used by me so it's almost always up.
 
-Oh and your account will be **automatically blocked after one week** because I'm not made of money.
+Oh and your account will be _automatically blocked after one month_ because I'm not made of money.
