@@ -19,4 +19,7 @@ Still there are also advantages to the demo site:
 * It runs on a secure https connection.
 * It's also used by me so it's almost always up.
 
-Oh and your account will be _automatically blocked after one month_ because I'm not made of money.
+Some other things you must remember:
+
+* The demo site has a trial period, which is one month. After one month, you will no longer be able to login.
+* If your email address is invalid, your account is automatically blocked.
