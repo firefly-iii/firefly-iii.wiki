@@ -45,10 +45,10 @@ Once you've set this up, run the following commands:
 * ``composer install``
 * ``php artisan migrate --seed --env=production``
 
-Finally, make sure that the storage directories are writeable, _for example_ by using this command:
+Finally, make sure that the storage directories are writeable, _for example_ by using these commands:
 
+* ``chown -R www-data:www-data storage``
 * ``chmod -R g+w storage``
-* ``chmod -R 775 storage``
 
 ### Registering
 
