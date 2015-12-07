@@ -60,6 +60,10 @@ You will see a Sign In screen. Use the Register pages to create a new account. A
 
 Some common errors:
 
+### 500 errors, logs are empty
+
+If the logs are empty (``storage/logs``) Firefly can't write to them. See above for the commands. If the logs still remain empty, do you have a  the map ``vendor
+
 ### Return value
 
 `Fatal error: Can't use method return value in write context in /var/www/firefly-iii/bootstrap/cache/compiled.php on line 646`
