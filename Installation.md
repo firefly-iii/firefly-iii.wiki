@@ -62,7 +62,7 @@ Some common errors:
 
 ### 500 errors, logs are empty
 
-If the logs are empty (``storage/logs``) Firefly can't write to them. See above for the commands. If the logs still remain empty, do you have a  the map ``vendor
+If the logs are empty (``storage/logs``) Firefly can't write to them. See above for the commands. If the logs still remain empty, do you have a the ``vendor`` in your Firefly root? If not, run the Composer commands.
 
 ### Return value
 
