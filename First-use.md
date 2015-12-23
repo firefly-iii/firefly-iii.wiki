@@ -5,11 +5,9 @@ When you launch Firefly, you'll be asked to login. Since you have no account, pl
 Enter an email address and set a password. Firefly will subsequently log you in. You should get an email as well, confirming your registration.
 
 # Start from scratch
-Once you have a new account, you'll need at least _one_ [asset account](Asset-accounts) to continue.
+Once you have a new account, Firefly III will ask you for some basic information.
 
-Create a new asset account by clicking "Start from scratch". _Only_ fill in the "Name". Leave the other values alone for now. Press "Store new asset account".
-
-The list you see contains one account, the one you just made. Continue by creating your other asset accounts, if this applies to you. Most people also have a savings account. To create it, select ``Actions`` (on the right in the bar that says ``Asset accounts`` and click ``New asset account``.
+Once created, the page you see contains one or more accounts, the one(s) you just made. Continue by creating your other asset accounts, if this applies to you. Some people have multiple savings accounts. To create it, select ``Actions`` (on the right in the bar that says ``Asset accounts`` and click ``New asset account``.
 
 # Create a new budget
 Create a budget called "Groceries". This will contain transactions that are groceries, like food and household items. Click ``Budgets``, then ``Create new budget``. Fill in "Groceries" and press ``Store new budget``.
