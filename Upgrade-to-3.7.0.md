@@ -20,6 +20,7 @@ Change the following lines. Please not that the "x" used here is substituted for
 * Change ``EMAIL_USERNAME=x`` to ``MAIL_USERNAME=x``
 * Change ``EMAIL_PASSWORD=x`` to ``MAIL_PASSWORD=x``
 
+Make sure that ``MAIL_ENCRYPTION`` matches your mail provider's encryption. If you use GMail, it is 'tls'.
 ## Remove lines
 If present, remove the following:
 
