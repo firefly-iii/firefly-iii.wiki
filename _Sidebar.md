@@ -1,8 +1,8 @@
 * [**Home**](https://github.com/JC5/firefly-iii/wiki)
-* [**Full description**](https://github.com/JC5/firefly-iii/wiki/full-description)
+* [**Full description**](http://jc5.github.io/firefly-iii//description/)
 * **Installation & upgrade**
-  * [**Installation**](https://github.com/JC5/firefly-iii/wiki/Installation)
-  * [**Upgrade**](https://github.com/JC5/firefly-iii/wiki/Upgrade-instructions)
+  * [**Installation**](http://jc5.github.io/firefly-iii//installation-guide/)
+  * [**Upgrade**](http://jc5.github.io/firefly-iii//upgrade-guide/)
 * [**First use guide**](https://github.com/JC5/firefly-iii/wiki/First-use)
   * [**Saving money**](https://github.com/JC5/firefly-iii/wiki/Saving-money)
   * [**Budgeting**](https://github.com/JC5/firefly-iii/wiki/Budgeting)
