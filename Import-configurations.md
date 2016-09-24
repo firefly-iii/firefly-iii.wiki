@@ -4,6 +4,6 @@ These are created by users, and are not guaranteed to be correct. However, they 
 
 
 ### The Netherlands
-* Rabobank
+* [Rabobank](https://raw.githubusercontent.com/JC5/firefly-iii-help/master/configuration/nl-rabobank.json)
 * ABN Amro
 * ING
