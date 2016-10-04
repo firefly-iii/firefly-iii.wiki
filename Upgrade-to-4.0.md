@@ -18,6 +18,11 @@ Using tools such as phpMyAdmin or Sequel Pro, compare each table and change your
 
 Once you have updated your database, point your new installation to the old database. It should run fine.
 
+## License
+
+Please note that this work is licensed under a [Creative Commons Attribution-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-sa/4.0/) as of version 4.0.0.
+
+
 # Conclusion
 
 I apologize for the inconvenience this causes. I know Firefly is growing ever more popular (which is good!) and this isn't really helping. I just didn't expect all of you to actually start using this tool. So all the mess from before you guys started using it is coming back to bite me in the butt.
